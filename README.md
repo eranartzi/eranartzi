@@ -1,11 +1,11 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-  <img src="banner-light.svg" width="100%" alt="An agent crosses a contribution graph, collecting 13 yellow bananas and avoiding the blue ones.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eranartzi/eranartzi/main/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/eranartzi/eranartzi/main/banner-light.svg" width="100%" alt="An agent crosses a contribution graph, collecting 13 yellow bananas and avoiding the blue ones.">
 </picture>
 
 Hi, I'm Eran. I've been training agents since the reward was bananas.
 
-The one up there is real: a small Q-learning agent, trained on random boards and then dropped on this one. The greener the square, the more reward it expected from there. [Here's the code.](banana.py)
+The one up there is real: a small Q-learning agent, trained on random boards and then dropped on this one. The greener the square, the more reward it expected from there. [Here's the code.](https://github.com/eranartzi/eranartzi/blob/main/banana.py)
 
 ### Agents I've trained
 
