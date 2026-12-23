@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/eranartzi/eranartzi/main/banner-light.svg" width="100%" alt="An agent crosses a contribution graph, collecting 13 yellow bananas and avoiding the blue ones.">
 </picture>
 
-Hi, I'm Eran. I've been training agents since the reward was bananas.
+Hi, I'm Eran. I build AI agents, and I've been training them since the reward was bananas.
 
 The one up there is real: a small Q-learning agent, trained on random boards and then dropped on this one. The greener the square, the more reward it expected from there. [Here's the code.](https://github.com/eranartzi/eranartzi/blob/main/banana.py)
 
